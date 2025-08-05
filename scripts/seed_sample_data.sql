@@ -1,0 +1,13 @@
+-- Insert sample users (passwords are 'password' hashed)
+INSERT INTO users (name, email, email_verified_at, password, bio, website, github, linkedin, created_at, updated_at) VALUES
+('John Doe', 'john@example.com', NOW(), '$2y$12$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'Full-stack developer passionate about creating amazing web experiences', 'https://johndoe.dev', 'https://github.com/johndoe', 'https://linkedin.com/in/johndoe', NOW(), NOW()),
+('Jane Smith', 'jane@example.com', NOW(), '$2y$12$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'UI/UX Designer with a love for clean, user-friendly interfaces', 'https://janesmith.design', 'https://github.com/janesmith', 'https://linkedin.com/in/janesmith', NOW(), NOW()),
+('Mike Johnson', 'mike@example.com', NOW(), '$2y$12$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'Mobile app developer specializing in React Native and Flutter', NULL, 'https://github.com/mikejohnson', NULL, NOW(), NOW());
+
+-- Insert sample portfolio items
+INSERT INTO portfolios (user_id, title, description, image_url, project_url, github_url, technologies, category, featured, "order", created_at, updated_at) VALUES
+(1, 'E-commerce Platform', 'A full-featured e-commerce platform built with Laravel and Vue.js. Features include user authentication, product catalog, shopping cart, and payment integration.', NULL, 'https://demo-ecommerce.com', 'https://github.com/johndoe/ecommerce', '["Laravel", "Vue.js", "MySQL", "Stripe", "Tailwind CSS"]', 'web', true, 1, NOW(), NOW()),
+(1, 'Task Management App', 'A collaborative task management application with real-time updates, team collaboration features, and project tracking capabilities.', NULL, 'https://taskapp.demo.com', 'https://github.com/johndoe/taskapp', '["React", "Node.js", "Socket.io", "MongoDB", "Express"]', 'web', false, 2, NOW(), NOW()),
+(2, 'Mobile Banking UI', 'Modern and intuitive mobile banking application interface design with focus on accessibility and user experience.', NULL, NULL, NULL, '["Figma", "Adobe XD", "Principle", "InVision"]', 'design', true, 1, NOW(), NOW()),
+(2, 'Restaurant Website Redesign', 'Complete redesign of a restaurant website with improved user flow, online ordering system, and mobile-first approach.', NULL, 'https://restaurant-demo.com', NULL, '["HTML", "CSS", "JavaScript", "WordPress"]', 'web', false, 2, NOW(), NOW()),
+(3, 'Fitness Tracking App', 'Cross-platform mobile application for fitness tracking with workout plans, progress monitoring, and social features.', NULL, NULL, 'https://github.com/mikejohnson/fitness-app', '["React Native", "Firebase", "Redux", "Expo"]', 'mobile', true, 1, NOW(), NOW());
